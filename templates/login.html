@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kirish</title>
+</head>
+<body>
+<h2>Kirish</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Login</button>
+</form>
+<p>Akkaunt yo‘qmi? <a href="{% url 'register' %}">Register</a></p>
+</body>
+</html>
